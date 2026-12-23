@@ -1,5 +1,7 @@
 教程地址：[**shadertoy.peakcoder.com**](https://shadertoy.peakcoder.com)
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 你好！我的朋友，我最近对着色器以及它们的神奇之处着迷。今天，我将讨论如何使用一个名为 [Shadertoy](https://www.shadertoy.com/) 的出色在线工具创建像素着色器，该工具由两位非常有才华的人 [Inigo Quilez](https://www.iquilezles.org/) 和 [Pol Jeremias](http://www.poljeremias.com/) 创建。
 
 我大概花了三周，翻译整理了作者 [Nathan Vaughn](https://inspirnathan.com/about) 在他的博客上的 [Shadertoy 英文教程](https://inspirnathan.com/posts/47-shadertoy-tutorial-part-1)，有兴趣的可以去观摩学习英文原版。
